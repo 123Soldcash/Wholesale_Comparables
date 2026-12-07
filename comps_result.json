@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-03-26T23:00:20.722267",
-  "address": "1403 E 4th St Sanford, FL 32771",
-  "county": "unknown",
+  "generatedAt": "2026-12-07T22:08:19.707739",
+  "address": "4423 Bass St, Tampa, FL 33617",
+  "county": "hillsborough",
   "property": {
-    "address": "1403 E 4th St Sanford, FL 32771",
+    "address": "4423 Bass St, Tampa, FL 33617",
     "owner": null,
     "sf": null,
     "yearBuilt": null,
@@ -13,11 +13,11 @@
     "lastSaleAmount": null,
     "lastSaleDate": null,
     "assessedValue": null,
-    "paUrl": "https://floridarevenue.com/property/Pages/Public_PropertyTax.aspx?county=unknown",
-    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=1403%20E%204th%20St%20Sanford%2C%20FL%2032771",
-    "googleMapsUrl": "https://www.google.com/maps/search/1403%20E%204th%20St%20Sanford%2C%20FL%2032771",
-    "zillowUrl": "https://www.zillow.com/homes/1403%20E%204th%20St%20Sanford%2C%20FL%2032771_rb/",
-    "redfinUrl": "https://www.redfin.com/FL/1403%20E%204th%20St%20Sanford%2C%20FL%2032771"
+    "paUrl": "https://floridarevenue.com/property/Pages/Public_PropertyTax.aspx?county=hillsborough",
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=4423%20Bass%20St%2C%20Tampa%2C%20FL%2033617",
+    "googleMapsUrl": "https://www.google.com/maps/search/4423%20Bass%20St%2C%20Tampa%2C%20FL%2033617",
+    "zillowUrl": "https://www.zillow.com/homes/4423%20Bass%20St%2C%20Tampa%2C%20FL%2033617_rb/",
+    "redfinUrl": "https://www.redfin.com/FL/4423%20Bass%20St%2C%20Tampa%2C%20FL%2033617"
   },
   "sold6": [],
   "sold12": [],
